@@ -27,8 +27,8 @@
  "shortcuts": [
   {
    "label": "POS",
-   "link_to": "point-of-sale",
-   "type": "Page"
+   "type": "URL",
+   "url": "/app/point-of-sale"
   },
   {
    "label": "Material Request",

@@ -7,8 +7,8 @@ def create_shop_workspace():
 	shortcuts = [
 		{
 			"id": "pos",
-			"type": "Page",
-			"link_to": "point-of-sale",
+			"type": "URL",
+			"url": "/app/point-of-sale",
 			"label": "POS",
 		},
 		{
@@ -57,7 +57,8 @@ def create_shop_workspace():
 			"shortcuts",
 			{
 				"type": shortcut["type"],
-				"link_to": shortcut["link_to"],
+				"link_to": shortcut.get("link_to"),
+				"url": shortcut.get("url"),
 				"label": shortcut["label"],
 			},
 		)
