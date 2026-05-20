@@ -1,0 +1,27 @@
+{
+ "app": "shop",
+ "creation": "2026-05-20 23:22:03.369714",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "shopping-cart",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Shop",
+   "link_to": "Shop",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-05-20 23:22:03.369714",
+ "modified_by": "Administrator",
+ "name": "Shop",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Shop"
+}
