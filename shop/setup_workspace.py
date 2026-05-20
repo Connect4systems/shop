@@ -4,19 +4,32 @@ import json
 
 def create_shop_workspace():
 	workspace_name = "Shop"
+	shortcuts = [
+		{
+			"id": "pos",
+			"type": "Page",
+			"link_to": "point-of-sale",
+			"label": "POS",
+		},
+		{
+			"id": "material_request",
+			"type": "DocType",
+			"link_to": "Material Request",
+			"label": "Material Request",
+		},
+	]
 
 	content = json.dumps(
 		[
-			{
-				"id": "point_of_sale",
-				"type": "shortcut",
-				"data": {"shortcut_name": "Point of Sale", "col": 3},
-			},
-			{
-				"id": "material_request",
-				"type": "shortcut",
-				"data": {"shortcut_name": "Material Request", "col": 3},
-			},
+			{"id": "shortcut_header", "type": "header", "data": {"text": "Shortcuts", "col": 12}},
+			*[
+				{
+					"id": shortcut["id"],
+					"type": "shortcut",
+					"data": {"shortcut_name": shortcut["label"], "col": 3},
+				}
+				for shortcut in shortcuts
+			],
 		]
 	)
 
@@ -38,6 +51,16 @@ def create_shop_workspace():
 			"content": content,
 		}
 	)
+	ws.set("shortcuts", [])
+	for shortcut in shortcuts:
+		ws.append(
+			"shortcuts",
+			{
+				"type": shortcut["type"],
+				"link_to": shortcut["link_to"],
+				"label": shortcut["label"],
+			},
+		)
 
 	ws.save(ignore_permissions=True)
 
