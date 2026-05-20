@@ -1,0 +1,20 @@
+{
+ "app": "shop",
+ "creation": "2026-05-20 23:22:03.369714",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "shopping-cart",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Shop",
+ "link_to": "Shop",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-05-20 23:22:03.369714",
+ "modified_by": "Administrator",
+ "name": "Shop",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -86,7 +86,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "shop.install.before_install"
-# after_install = "shop.install.after_install"
+after_install = "shop.setup_workspace.create_shop_workspace"
+after_migrate = ["shop.setup_workspace.create_shop_workspace"]
 
 # Uninstallation
 # ------------
